@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AIO HUB PSM VPN — မြန်ဆန် • လုံခြုံ • အရည်အသွေးမြင့်</title>
-<meta name="description" content="AIO HUB PSM VPN v1.7.0 — Android နှင့် Windows အတွက်။ Server 19 ခု၊ Free တစ်နေ့ 2 နာရီ၊ Ads Blocker (Premium)၊ Kill Switch နှင့် Split Tunnel ပါဝင်သည်။">
+<meta name="description" content="AIO HUB PSM VPN v1.7.1 — Android နှင့် Windows အတွက်။ Server 19 ခု၊ Free တစ်နေ့ 2 နာရီ၊ Ads Blocker (Premium)၊ Kill Switch နှင့် Split Tunnel ပါဝင်သည်။">
 <link rel="icon" href="logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Padauk:wght@400;700&display=swap" rel="stylesheet">
@@ -78,8 +78,8 @@ footer{border-top:1px solid var(--line);text-align:center;color:var(--muted);pad
 <div class="dl" id="download">
 <div class="dlcard">
 <h3>Android</h3>
-<div class="meta"><span id="android-version">v1.7.0</span> • <span id="android-size">~146 MB</span></div>
-<a class="btn" id="android-btn" href="https://github.com/thantzinmyo/aio-hub-psm-vpn/releases/download/v1.7.0/aio-hub-psm-v1.7.0-release.apk">Android Download</a>
+<div class="meta"><span id="android-version">v1.7.1</span> • <span id="android-size">~136.1 MB</span></div>
+<a class="btn" id="android-btn" href="https://github.com/thantzinmyo/aio-hub-psm-vpn-releases/releases/download/android-v1.7.1/aio-hub-psm-v1.7.1-release.apk">Android Download</a>
 </div>
 <div class="dlcard">
 <h3>Windows</h3>
@@ -148,7 +148,7 @@ footer{border-top:1px solid var(--line);text-align:center;color:var(--muted);pad
   function fmtSize(bytes) {
     return "~" + (bytes / (1024 * 1024)).toFixed(1) + " MB";
   }
-  function update(repo, pick, btnId, verId, sizeId) {
+  function update(repo, pick, btnId, verId, sizeId, tagPrefix) {
     fetch("https://api.github.com/repos/" + repo + "/releases?per_page=10", {
       headers: { "Accept": "application/vnd.github+json" }
     })
@@ -158,22 +158,23 @@ footer{border-top:1px solid var(--line);text-align:center;color:var(--muted);pad
         for (var i = 0; i < releases.length; i++) {
           var rel = releases[i];
           if (rel.draft || rel.prerelease) continue;
+          if (tagPrefix && rel.tag_name.indexOf(tagPrefix) !== 0) continue;
           var asset = null;
           for (var j = 0; j < rel.assets.length; j++) {
             if (pick(rel.assets[j].name)) { asset = rel.assets[j]; break; }
           }
           if (!asset) continue;
           document.getElementById(btnId).href = asset.browser_download_url;
-          document.getElementById(verId).textContent = rel.tag_name;
+          document.getElementById(verId).textContent = tagPrefix ? rel.tag_name.slice(tagPrefix.length) : rel.tag_name;
           document.getElementById(sizeId).textContent = fmtSize(asset.size);
           return;
         }
       })
       .catch(function () { /* keep the static fallback */ });
   }
-  update("thantzinmyo/aio-hub-psm-vpn",
+  update("thantzinmyo/aio-hub-psm-vpn-releases",
     function (name) { return name.toLowerCase().endsWith(".apk"); },
-    "android-btn", "android-version", "android-size");
+    "android-btn", "android-version", "android-size", "android-");
   update("thantzinmyo/aio-hub-psm-vpn-windows",
     function (name) { return name.toLowerCase().endsWith("-setup.exe"); },
     "windows-btn", "windows-version", "windows-size");
