@@ -86,6 +86,55 @@ nav a.link:hover{color:var(--gold-soft)}
 .speeds span{font-size:.7rem;color:var(--muted2);letter-spacing:.06em}
 .preview-cap{text-align:center;color:var(--muted2);font-size:.88rem;margin-top:12px}
 
+
+/* real app replica — Android 1.8.0 Home (Merged Final, gold) */
+.app-screen{border-radius:30px;overflow:hidden;position:relative;text-align:left;
+  background:radial-gradient(300px 200px at 50% -30px,rgba(217,169,44,.20),transparent 65%),linear-gradient(180deg,#15161c,#0e0f13 55%,#101116);
+  color:#f7f3e8;font-size:13px;line-height:1.45}
+.app-head{display:flex;align-items:center;gap:9px;padding:16px 16px 4px}
+.app-head img{width:40px;height:40px;border-radius:50%;border:2px solid #d9a92c;object-fit:cover;box-shadow:0 0 14px rgba(217,169,44,.45)}
+.app-head .t{font-weight:800;font-size:15px;letter-spacing:.2px;line-height:1.15}
+.app-head .t b{color:#f2cd5c}
+.app-head .s{font-size:6.8px;letter-spacing:.08em;white-space:nowrap;color:#a39b87;font-weight:700}
+.app-prem{margin-left:auto;background:linear-gradient(180deg,#f2cd5c,#d9a92c);color:#1c1402;font-weight:800;
+  font-size:9.5px;border-radius:999px;padding:6px 10px;white-space:nowrap;box-shadow:0 6px 18px rgba(217,169,44,.35)}
+.app-status{text-align:center;margin-top:14px;font-size:19px;font-weight:800}
+.app-status i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#3ddc84;margin-right:7px;box-shadow:0 0 10px #3ddc84}
+.app-hint{text-align:center;color:#a39b87;font-size:11px;margin-top:1px}
+.app-hero{width:178px;height:178px;margin:14px auto 4px;border-radius:50%;position:relative;display:grid;place-items:center;
+  background:radial-gradient(circle,rgba(217,169,44,.16),transparent 68%)}
+.app-hero:before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid rgba(242,205,92,.85);
+  box-shadow:0 0 34px rgba(217,169,44,.45),inset 0 0 24px rgba(217,169,44,.25)}
+.app-hero:after{content:"";position:absolute;inset:11px;border-radius:50%;border:1.5px solid rgba(217,169,44,.55)}
+.app-disc{width:128px;height:128px;border-radius:50%;display:grid;place-items:center;text-align:center;
+  background:radial-gradient(circle at 50% 30%,rgba(255,255,255,.10),rgba(255,255,255,.03) 65%),#17181f;
+  border:1px solid rgba(242,205,92,.35);box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}
+.app-disc svg{width:40px;height:40px;stroke:#f2cd5c;margin:0 auto}
+.app-disc span{display:block;font-size:9.5px;font-weight:800;letter-spacing:.16em;color:#f2cd5c;margin-top:3px}
+.app-server{margin:14px 16px 0;position:relative;background:rgba(255,255,255,.055);border:1px solid rgba(242,205,92,.28);
+  border-radius:17px;padding:12px 14px;display:flex;align-items:center;gap:11px}
+.app-flag{width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.07);display:grid;place-items:center;font-size:21px;flex:none}
+.app-server .n{font-weight:800;font-size:14.5px;line-height:1.2}
+.app-server .p{color:#a39b87;font-size:11px}
+.app-chip{display:inline-block;background:rgba(217,169,44,.16);color:#f2cd5c;border:1px solid rgba(217,169,44,.4);
+  font-size:8px;font-weight:800;letter-spacing:.1em;border-radius:999px;padding:1px 7px;margin-bottom:3px}
+.app-ping{margin-left:auto;text-align:right}
+.app-ping b{color:#f2cd5c;font-size:14px}
+.app-ping span{display:block;color:#a39b87;font-size:10px}
+.app-swap{position:absolute;top:-15px;right:12px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(180deg,#f2cd5c,#d9a92c);color:#1c1402;font-weight:800;font-size:15px;box-shadow:0 8px 20px rgba(217,169,44,.4)}
+.app-stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:12px 16px 0}
+.app-stats div{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:8px 4px;text-align:center}
+.app-stats span{display:block;color:#a39b87;font-size:9.5px;font-weight:700}
+.app-stats b{font-size:13px}
+.app-ip{text-align:center;color:#a39b87;font-size:11px;margin:12px 0 4px}
+.app-nav{display:grid;grid-template-columns:repeat(4,1fr);margin-top:10px;padding:9px 8px 13px;
+  background:rgba(10,10,13,.72);border-top:1px solid rgba(255,255,255,.08);text-align:center}
+.app-nav div{color:#cfc8b4;font-size:10px;font-weight:700}
+.app-nav svg{width:20px;height:20px;stroke:currentColor;display:block;margin:0 auto 2px}
+.app-nav .on{color:#f2cd5c}
+.app-nav .on svg{background:rgba(217,169,44,.20);border-radius:999px;padding:2px 9px;width:38px}
+
 /* ---------- Download ---------- */
 .dl{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:860px;margin:38px auto 8px}
 @media(max-width:640px){.dl{grid-template-columns:1fr}}
@@ -285,23 +334,23 @@ footer img{width:52px;height:52px;border-radius:50%;border:2px solid var(--gold)
 </div>
 <div>
 <div class="preview" aria-hidden="true">
-<div class="phone"><div class="screen">
-<div class="notch"></div>
-<img src="logo.jpg" alt="">
-<div class="appname">AIO HUB PSM VPN</div>
-<div class="appsub">PREMIUM GLASS</div>
-<div class="ring"><div class="inner">
-<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 3v8"/><path d="M6.3 6.5a8 8 0 1 0 11.4 0"/></svg>
-</div></div>
-<div class="connect">CONNECT</div>
-<div class="speeds">
-<div><b>↓ —</b><span>DOWNLOAD</span></div>
-<div><b>↑ —</b><span>UPLOAD</span></div>
-<div><b>00:00</b><span>ချိတ်ဆက်ချိန်</span></div>
+<div class="phone"><div class="app-screen">
+<div class="app-head"><img src="logo.jpg" alt=""><div><div class="t">AIO HUB <b>PSM</b></div><div class="s">PREMIUM SERVICE MYANMAR</div></div><span class="app-prem">♛ PREMIUM</span></div>
+<div class="app-status"><i></i>Connected</div>
+<div class="app-hint">Tap to choose a server</div>
+<div class="app-hero"><div class="app-disc"><div><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v8"/><path d="M6.3 6.5a8 8 0 1 0 11.4 0"/></svg><span>DISCONNECT</span></div></div></div>
+<div class="app-server"><span class="app-swap">⇄</span><span class="app-flag">🇹🇭</span><div><span class="app-chip">APP SERVER</span><div class="n">TH Trojan</div><div class="p">Trojan • Premium</div></div><div class="app-ping"><b>42 ms</b><span>Ping</span></div></div>
+<div class="app-stats"><div><span>Duration</span><b>00:12:53</b></div><div><span>↓ Download</span><b>1.2 MB/s</b></div><div><span>↑ Upload</span><b>312 KB/s</b></div></div>
+<div class="app-ip">IP address: ***.***.***.*** &nbsp;👁</div>
+<div class="app-nav">
+<div class="on"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Home</div>
+<div><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2a2 2 0 1 0 0 4v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2a2 2 0 1 0 0-4z"/></svg>Redeem</div>
+<div><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Info</div>
+<div><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v3M12 18.2v3M2.8 12h3M18.2 12h3M5.5 5.5l2.1 2.1M16.4 16.4l2.1 2.1M18.5 5.5l-2.1 2.1M7.6 16.4l-2.1 2.1"/></svg>Settings</div>
 </div>
 </div></div>
 </div>
-<p class="preview-cap">v1.8.0 ဒီဇိုင်းအသစ် — Home မှာ Speed နှင့် ချိတ်ဆက်ချိန်</p>
+<p class="preview-cap">Android v1.8.0 App အစစ် Home Screen — Speed နှင့် ချိတ်ဆက်ချိန်</p>
 </div>
 </div>
 
@@ -572,7 +621,7 @@ footer img{width:52px;height:52px;border-radius:50%;border:2px solid var(--gold)
 <div class="card"><h3>Free တစ်နေ့ 2 နာရီ</h3><p>Free သုံးစွဲသူများ တစ်နေ့ကို 2 နာရီ အခမဲ့ သုံးနိုင်ပါတယ်။</p></div>
 <div class="card"><h3>Premium Features</h3><p>Auto Connect၊ Kill Switch နှင့် Ads Blocker တို့ကို Premium သုံးစွဲသူများ အသုံးပြုနိုင်ပါတယ်။</p></div>
 <div class="card"><h3>Kill Switch (Premium)</h3><p>VPN ချိတ်ဆက်မှု ပြတ်သွားရင် အင်တာနက်ကို ပိတ်ထားပေးလို့ ကိုယ့်အချက်အလက်တွေ မပေါက်ကြားအောင် ကာကွယ်ပေးပါတယ်။</p></div>
-<div class="card"><h3>Split Tunnel</h3><p>ဘယ် app / domain တွေကို VPN ထဲ ထည့်မယ်၊ ဘယ်ဟာတွေကို တိုက်ရိုက်သွားမယ်ဆိုတာ ကိုယ်တိုင် ရွေးနိုင်ပါတယ်။</p></div>
+<div class="card"><h3>Split Tunnel</h3><p>VPN မသုံးချင်တဲ့ app တွေကို ရွေးထားရင် အဲဒီ app တွေ တိုက်ရိုက်သွားပြီး ကျန်တာ VPN ထဲက သွားပါတယ် — ဥပမာ Banking app တွေကို တိုက်ရိုက်ထားပြီး ကျန်တာကို VPN နဲ့ ကာကွယ်ထားနိုင်ပါတယ်။</p></div>
 <div class="card"><h3>အပူသက်သာ၊ Battery သက်သာ</h3><p>Background အလုပ်များကို လျှော့ထားလို့ ကြာကြာသုံးရင် ဖုန်းအပူသက်သာပြီး battery လည်း သက်သာပါတယ်။</p></div>
 <div class="card"><h3>မြန်မာ + English</h3><p>App ကို မြန်မာဘာသာ သို့မဟုတ် English ဘာသာဖြင့် သုံးနိုင်ပါတယ်။</p></div>
 <div class="card"><h3>Premium</h3><p>Premium Server အားလုံးနှင့် Premium Features များကို သုံးချင်ရင် Admin ကို ဆက်သွယ်ပါ။</p></div>
